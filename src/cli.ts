@@ -121,11 +121,22 @@ program
   .action(async (options) => {
     try {
       if (options.set) {
-        const [key, value] = options.set.split('=');
-        await configManager.set(key, value);
+        const [key, valueStr] = options.set.split('=');
+        // Parse value based on key type
+        let value: any = valueStr;
+        if (valueStr === 'true' || valueStr === 'false') {
+          value = valueStr === 'true';
+        } else if (!isNaN(Number(valueStr))) {
+          value = Number(valueStr);
+        }
+        // For now, we'll use a generic approach since the CLI accepts string keys
+        const config = await configManager.getAll();
+        (config as any)[key] = value;
+        await configManager.save();
         logger.success(`Configuration updated: ${key} = ${value}`);
       } else if (options.get) {
-        const value = await configManager.get(options.get);
+        const config = await configManager.getAll();
+        const value = (config as any)[options.get];
         console.log(`${options.get}: ${value}`);
       } else if (options.list) {
         const config = await configManager.getAll();

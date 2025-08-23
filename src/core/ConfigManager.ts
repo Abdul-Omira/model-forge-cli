@@ -47,25 +47,25 @@ export class ConfigManager {
     }
   }
 
-  async save(): Promise<void> {
+  public async save(): Promise<void> {
     const dir = path.dirname(this.configPath);
     await fs.mkdir(dir, { recursive: true });
     const content = yaml.stringify(this.config);
     await fs.writeFile(this.configPath, content, 'utf-8');
   }
 
-  async get(key: string): Promise<any> {
+  async get<K extends keyof Config>(key: K): Promise<Config[K] | undefined> {
     await this.load();
-    return (this.config as any)[key];
+    return this.config[key];
   }
 
-  async set(key: string, value: any): Promise<void> {
+  async set<K extends keyof Config>(key: K, value: Config[K]): Promise<void> {
     await this.load();
-    (this.config as any)[key] = value;
+    this.config[key] = value;
     await this.save();
   }
 
-  async getAll(): Promise<Config> {
+  public async getAll(): Promise<Config> {
     await this.load();
     return this.config;
   }
