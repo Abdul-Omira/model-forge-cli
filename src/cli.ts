@@ -123,7 +123,7 @@ program
       if (options.set) {
         const [key, valueStr] = options.set.split('=');
         // Parse value based on key type
-        let value: any = valueStr;
+        let value: string | number | boolean = valueStr;
         if (valueStr === 'true' || valueStr === 'false') {
           value = valueStr === 'true';
         } else if (!isNaN(Number(valueStr))) {
@@ -131,12 +131,12 @@ program
         }
         // For now, we'll use a generic approach since the CLI accepts string keys
         const config = await configManager.getAll();
-        (config as any)[key] = value;
+        (config as Record<string, string | number | boolean>)[key] = value;
         await configManager.save();
         logger.success(`Configuration updated: ${key} = ${value}`);
       } else if (options.get) {
         const config = await configManager.getAll();
-        const value = (config as any)[options.get];
+        const value = (config as Record<string, string | number | boolean>)[options.get];
         console.log(`${options.get}: ${value}`);
       } else if (options.list) {
         const config = await configManager.getAll();
@@ -191,10 +191,11 @@ program
       ]);
 
       switch (action) {
-        case 'List installed models':
+        case 'List installed models': {
           await program.commands.find((cmd) => cmd.name() === 'list')?.parseAsync(process.argv.slice(0, 2).concat(['list', '-i']));
           break;
-        case 'Install a new model':
+        }
+        case 'Install a new model': {
           const availableModels = await modelManager.listAvailableModels();
           const { modelToInstall } = await inquirer.prompt([
             {
@@ -206,8 +207,10 @@ program
           ]);
           await modelManager.installModel(modelToInstall, false);
           break;
-        case 'Exit':
+        }
+        case 'Exit': {
           process.exit(0);
+        }
       }
     } catch (error) {
       logger.error(`Interactive mode error: ${error}`);
