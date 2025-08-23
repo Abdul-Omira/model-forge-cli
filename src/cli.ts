@@ -14,8 +14,8 @@ const modelManager = new ModelManager();
 const configManager = new ConfigManager();
 
 program
-  .name('ai-hub')
-  .description('AI Model Hub - Manage and run AI models locally with ease')
+  .name('model-forge')
+  .description('Model Forge - Manage and run AI models locally with ease')
   .version('1.0.0');
 
 program

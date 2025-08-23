@@ -1,9 +1,9 @@
-// Example: Basic usage of AI Model Hub
+// Example: Basic usage of Model Forge CLI
 
 const { exec } = require('child_process');
 
 // Install a model
-exec('ai-hub install phi-2', (error, stdout, stderr) => {
+exec('model-forge install phi-2', (error, stdout, stderr) => {
   if (error) {
     console.error(`Error: ${error.message}`);
     return;
@@ -12,7 +12,7 @@ exec('ai-hub install phi-2', (error, stdout, stderr) => {
 });
 
 // List installed models
-exec('ai-hub list --installed', (error, stdout, stderr) => {
+exec('model-forge list --installed', (error, stdout, stderr) => {
   if (error) {
     console.error(`Error: ${error.message}`);
     return;
@@ -21,7 +21,7 @@ exec('ai-hub list --installed', (error, stdout, stderr) => {
 });
 
 // Start model server
-exec('ai-hub serve phi-2 --port 3000', (error, stdout, stderr) => {
+exec('model-forge serve phi-2 --port 3000', (error, stdout, stderr) => {
   if (error) {
     console.error(`Error: ${error.message}`);
     return;

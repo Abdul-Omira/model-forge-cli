@@ -1,11 +1,11 @@
-# AI Model Hub 🚀
+# Model Forge CLI 🚀
 
-[![npm version](https://img.shields.io/npm/v/ai-model-hub.svg)](https://www.npmjs.com/package/ai-model-hub)
+[![npm version](https://img.shields.io/npm/v/model-forge-cli.svg)](https://www.npmjs.com/package/model-forge-cli)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Build Status](https://github.com/abdul-omira/ai-model-hub/workflows/CI/badge.svg)](https://github.com/abdul-omira/ai-model-hub/actions)
-[![Coverage Status](https://img.shields.io/codecov/c/github/abdul-omira/ai-model-hub)](https://codecov.io/gh/abdul-omira/ai-model-hub)
-[![Downloads](https://img.shields.io/npm/dm/ai-model-hub.svg)](https://www.npmjs.com/package/ai-model-hub)
-[![GitHub stars](https://img.shields.io/github/stars/abdul-omira/ai-model-hub.svg?style=social)](https://github.com/abdul-omira/ai-model-hub)
+[![Build Status](https://github.com/abdul-omira/model-forge-cli/workflows/CI/badge.svg)](https://github.com/abdul-omira/model-forge-cli/actions)
+[![Coverage Status](https://img.shields.io/codecov/c/github/abdul-omira/model-forge-cli)](https://codecov.io/gh/abdul-omira/model-forge-cli)
+[![Downloads](https://img.shields.io/npm/dm/model-forge-cli.svg)](https://www.npmjs.com/package/model-forge-cli)
+[![GitHub stars](https://img.shields.io/github/stars/abdul-omira/model-forge-cli.svg?style=social)](https://github.com/abdul-omira/model-forge-cli)
 
 > A powerful CLI tool for managing and running AI models locally with ease. Download, manage, serve, and benchmark AI models from Hugging Face and other sources with a single command.
 
@@ -32,14 +32,14 @@
 ### Install globally via npm:
 
 ```bash
-npm install -g ai-model-hub
+npm install -g model-forge-cli
 ```
 
 ### Or clone and build from source:
 
 ```bash
-git clone https://github.com/abdul-omira/ai-model-hub.git
-cd ai-model-hub
+git clone https://github.com/abdul-omira/model-forge-cli.git
+cd model-forge-cli
 npm install
 npm run build
 npm link
@@ -51,61 +51,61 @@ npm link
 
 ```bash
 # Show all available models from the registry
-ai-hub list --remote
+model-forge list --remote
 
 # Show only installed models
-ai-hub list --installed
+model-forge list --installed
 ```
 
 ### Install a Model
 
 ```bash
 # Install a specific model
-ai-hub install llama2-7b
+model-forge install llama2-7b
 
 # Force reinstall
-ai-hub install mistral-7b --force
+model-forge install mistral-7b --force
 ```
 
 ### Serve a Model
 
 ```bash
 # Start a local server for your model
-ai-hub serve phi-2
+model-forge serve phi-2
 
 # Custom port and host
-ai-hub serve codellama-7b --port 3000 --host 0.0.0.0
+model-forge serve codellama-7b --port 3000 --host 0.0.0.0
 ```
 
 ### Remove a Model
 
 ```bash
-ai-hub remove llama2-7b
+model-forge remove llama2-7b
 ```
 
 ### Run Benchmarks
 
 ```bash
-ai-hub benchmark phi-2
+model-forge benchmark phi-2
 ```
 
 ### Interactive Mode
 
 ```bash
-ai-hub interactive
+model-forge interactive
 ```
 
 ### Configuration
 
 ```bash
 # View current configuration
-ai-hub config --list
+model-forge config --list
 
 # Set a configuration value
-ai-hub config --set defaultModel=mistral-7b
+model-forge config --set defaultModel=mistral-7b
 
 # Get a specific configuration
-ai-hub config --get serverPort
+model-forge config --get serverPort
 ```
 
 ## 🤖 Available Models
@@ -152,17 +152,17 @@ curl -X POST http://localhost:8080/generate \
 
 ## 🔧 Configuration File
 
-Configuration is stored in `~/.ai-model-hub/config.yaml`:
+Configuration is stored in `~/.model-forge/config.yaml`:
 
 ```yaml
 defaultModel: phi-2
-modelsDirectory: ~/.ai-model-hub/models
+modelsDirectory: ~/.model-forge/models
 serverPort: 8080
 serverHost: localhost
 autoUpdate: true
 telemetry: false
 maxConcurrentDownloads: 3
-cacheDirectory: ~/.ai-model-hub/cache
+cacheDirectory: ~/.model-forge/cache
 ```
 
 ## 🧪 Development
@@ -223,7 +223,7 @@ If you find this project useful, please consider:
 
 **Abdul Omira** - [@abdul_omira](https://twitter.com/abdul_omira)
 
-Project Link: [https://github.com/abdul-omira/ai-model-hub](https://github.com/abdul-omira/ai-model-hub)
+Project Link: [https://github.com/abdul-omira/model-forge-cli](https://github.com/abdul-omira/model-forge-cli)
 
 ---
 

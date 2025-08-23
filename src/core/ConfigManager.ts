@@ -18,20 +18,20 @@ export class ConfigManager {
   private config: Config;
 
   constructor() {
-    this.configPath = path.join(process.env.HOME || '', '.ai-model-hub', 'config.yaml');
+    this.configPath = path.join(process.env.HOME || '', '.model-forge', 'config.yaml');
     this.config = this.getDefaultConfig();
   }
 
   private getDefaultConfig(): Config {
     return {
       defaultModel: 'phi-2',
-      modelsDirectory: path.join(process.env.HOME || '', '.ai-model-hub', 'models'),
+      modelsDirectory: path.join(process.env.HOME || '', '.model-forge', 'models'),
       serverPort: 8080,
       serverHost: 'localhost',
       autoUpdate: true,
       telemetry: false,
       maxConcurrentDownloads: 3,
-      cacheDirectory: path.join(process.env.HOME || '', '.ai-model-hub', 'cache'),
+      cacheDirectory: path.join(process.env.HOME || '', '.model-forge', 'cache'),
     };
   }
 

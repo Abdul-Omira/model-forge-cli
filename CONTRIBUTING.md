@@ -1,6 +1,6 @@
-# Contributing to AI Model Hub
+# Contributing to Model Forge CLI
 
-First off, thank you for considering contributing to AI Model Hub! It's people like you that make AI Model Hub such a great tool.
+First off, thank you for considering contributing to Model Forge CLI! It's people like you that make Model Forge CLI such a great tool.
 
 ## Code of Conduct
 

@@ -13,7 +13,7 @@ export class ModelManager {
   private logger: Logger;
 
   constructor() {
-    this.modelsDir = path.join(process.env.HOME || '', '.ai-model-hub', 'models');
+    this.modelsDir = path.join(process.env.HOME || '', '.model-forge', 'models');
     this.registry = new ModelRegistry();
     this.logger = new Logger();
   }

@@ -1,4 +1,4 @@
-// Example: Using the AI Model Hub API
+// Example: Using the Model Forge API
 
 const axios = require('axios');
 

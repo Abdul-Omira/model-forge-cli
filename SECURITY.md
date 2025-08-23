@@ -9,7 +9,7 @@
 
 ## Reporting a Vulnerability
 
-We take the security of AI Model Hub seriously. If you have discovered a security vulnerability, please follow these steps:
+We take the security of Model Forge CLI seriously. If you have discovered a security vulnerability, please follow these steps:
 
 1. **DO NOT** open a public issue
 2. Email security concerns to: abdul.omira@example.com
@@ -34,4 +34,4 @@ We take the security of AI Model Hub seriously. If you have discovered a securit
 4. Use environment-specific configurations for production deployments
 5. Regularly audit installed models
 
-Thank you for helping keep AI Model Hub and its users safe!
+Thank you for helping keep Model Forge CLI and its users safe!

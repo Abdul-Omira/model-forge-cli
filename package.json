@@ -1,10 +1,10 @@
 {
-  "name": "ai-model-hub",
+  "name": "model-forge-cli",
   "version": "1.0.0",
   "description": "A powerful CLI tool for managing and running AI models locally with ease",
   "main": "dist/index.js",
   "bin": {
-    "ai-hub": "./dist/cli.js"
+    "model-forge": "./dist/cli.js"
   },
   "scripts": {
     "build": "tsc",
@@ -60,10 +60,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/abdul-omira/ai-model-hub.git"
+    "url": "https://github.com/abdul-omira/model-forge-cli.git"
   },
   "bugs": {
-    "url": "https://github.com/abdul-omira/ai-model-hub/issues"
+    "url": "https://github.com/abdul-omira/model-forge-cli/issues"
   },
-  "homepage": "https://github.com/abdul-omira/ai-model-hub#readme"
+  "homepage": "https://github.com/abdul-omira/model-forge-cli#readme"
 }
