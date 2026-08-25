@@ -1,6 +1,6 @@
 {
   "name": "model-forge-cli",
-  "version": "1.0.0",
+  "version": "1.0.19",
   "description": "A powerful CLI tool for managing and running AI models locally with ease",
   "main": "dist/index.js",
   "bin": {

@@ -228,3 +228,16 @@ Project Link: [https://github.com/abdul-omira/model-forge-cli](https://github.co
 ---
 
 <p align="center">Made with ❤️ by Abdul Omira</p>
+## Architecture
+
+```
+src/
+  cli.ts                 Entry point - wires commander commands
+  core/
+    ConfigManager.ts     User config, defaults, model paths
+    ModelManager.ts      Download, list, and remove local models
+    ModelRegistry.ts     Registry of supported formats (GGUF, ONNX, HF)
+    ModelServer.ts       Local HTTP server for serving models
+  utils/Logger.ts        Consistent CLI logging
+  types/index.ts         Shared TypeScript types
+```
